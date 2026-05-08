@@ -1,0 +1,3 @@
+ALTER TABLE public.exams
+  ADD COLUMN IF NOT EXISTS available_from TIMESTAMPTZ,
+  ADD COLUMN IF NOT EXISTS available_until TIMESTAMPTZ;

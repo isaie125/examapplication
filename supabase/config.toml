@@ -1,0 +1,13 @@
+project_id = "gxuxfhyemdynaroexqcl"
+
+[functions.generate-exam]
+verify_jwt = true
+
+[functions.create-students]
+verify_jwt = true
+
+[functions.student-portal]
+verify_jwt = false
+
+[functions.preview-grade]
+verify_jwt = true
